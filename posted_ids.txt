@@ -215,3 +215,4 @@ woot:dewalt-dcb205c20v-max-5ah-battery-and-charger-kit-20
 woot:dewalt-dce530b-20v-max-heat-gun-29
 woot:dewalt-dcv580h-20v-max-cordless-shop-vac-0
 amazon:B0C3WVDZSH
+amazon:B0FLF4RY9F
