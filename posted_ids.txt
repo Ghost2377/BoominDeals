@@ -206,3 +206,11 @@ amazon:B0CG6NBJ61
 amazon:B0FRPDXJYC
 amazon:B0C6W3D4RM
 amazon:B0DJGDC3BD
+amazon:B00018MSNI
+amazon:B09BDL522H
+walmart:362321763
+walmart:5786814139
+woot:dewalt-dcb205-2c-20v-max-lithium-ion-battery-2pk-19
+woot:dewalt-dcb205c20v-max-5ah-battery-and-charger-kit-20
+woot:dewalt-dce530b-20v-max-heat-gun-29
+woot:dewalt-dcv580h-20v-max-cordless-shop-vac-0
