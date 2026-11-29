@@ -3284,5 +3284,41 @@
     ],
     "watch": "It tops out at 1080p, so pick a 4K stick if your TV is 4K. Amazon's own guidance points larger TVs toward the 4K models.",
     "verdict": "A bargain streaming stick for an HD TV."
+  },
+  {
+    "slug": "philips-hue-gradient-signe-table-lamp-black",
+    "date": "2026-11-28T23:30:00-05:00",
+    "title": "Philips Hue Gradient Signe Table Lamp (Black)",
+    "store": "amazon",
+    "asin": "B09BDL522H",
+    "category": "Smart Home",
+    "emoji": "💡",
+    "summary": "Philips Hue's slim gradient table lamp that blends several colors at once along its light bar and works with the Hue app, Alexa and Google Home.",
+    "why": "Amazon sells and ships it, it holds a 4.6-star rating from more than four hundred reviews, and the price is clearly below what other major stores are charging for the same black lamp right now.",
+    "who": [
+      "Anyone building a Hue setup who wants an accent light",
+      "Gamers and streamers who want color behind a desk or TV",
+      "Gift shoppers looking for a premium smart-home pick"
+    ],
+    "watch": "Full app control and syncing with other lights work best with a Hue Bridge. Check the color in the listing, since the white version is priced separately.",
+    "verdict": "A rare real markdown on one of Hue's best-looking lamps."
+  },
+  {
+    "slug": "sennheiser-hd-650-open-back-headphones",
+    "date": "2026-11-28T23:31:00-05:00",
+    "title": "Sennheiser HD 650 Open-Back Headphones",
+    "store": "amazon",
+    "asin": "B00018MSNI",
+    "category": "Tech",
+    "emoji": "🎧",
+    "summary": "Sennheiser's classic open-back reference headphones, known for a smooth, natural sound that has kept them a favorite with audio fans for years.",
+    "why": "Amazon sells and ships them with a 4.6-star rating from more than three thousand reviews, and new pairs have been selling for more on eBay over the last month.",
+    "who": [
+      "Listeners who want a long-term pair for home music",
+      "Anyone moving up from budget studio headphones",
+      "People who already own a headphone amp or DAC"
+    ],
+    "watch": "Open-back means sound leaks in and out, so they are not for commuting or shared rooms. They are easy to drive but sound their best with a decent amp.",
+    "verdict": "A strong price on a headphone that rarely goes on sale."
   }
 ]
