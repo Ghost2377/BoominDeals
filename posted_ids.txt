@@ -216,3 +216,6 @@ woot:dewalt-dce530b-20v-max-heat-gun-29
 woot:dewalt-dcv580h-20v-max-cordless-shop-vac-0
 amazon:B0C3WVDZSH
 amazon:B0FLF4RY9F
+amazon:B0FR6937TP
+amazon:B0DVD67F76
+amazon:B09WNG8RFY
