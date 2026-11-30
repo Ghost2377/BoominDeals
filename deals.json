@@ -3356,5 +3356,59 @@
     ],
     "watch": "Only this print is at the lowest price; other colors are priced higher, so check the exact color before you order.",
     "verdict": "A well-reviewed classic from a brand that rarely goes this low."
+  },
+  {
+    "slug": "final-fantasy-vii-remake-intergrade-switch-2",
+    "date": "2026-11-30T02:03:51-05:00",
+    "title": "Final Fantasy VII Remake Intergrade for Nintendo Switch 2 (Game-Key Card)",
+    "store": "amazon",
+    "asin": "B0FR6937TP",
+    "category": "Gaming",
+    "emoji": "🎮",
+    "summary": "The full Final Fantasy VII Remake Intergrade package for Nintendo Switch 2, including the Episode INTERmission story chapter, sold as a physical Game-Key Card.",
+    "why": "Amazon sells and ships this edition itself, and the major retailers we checked currently list it for noticeably more, so this is a real markdown rather than an inflated list price.",
+    "who": [
+      "Switch 2 owners who have not played the Remake yet",
+      "Fans who want Episode INTERmission included",
+      "Collectors who prefer a physical copy on the shelf"
+    ],
+    "watch": "This is a Game-Key Card: the card has to be in the console to play, and the game itself is a roughly 90 GB download over the internet, so check your storage and connection first. Rated Teen.",
+    "verdict": "A good pickup for anyone who has been waiting to play this on Switch 2, as long as the download size works for you."
+  },
+  {
+    "slug": "nespresso-vertuo-pop-plus-black",
+    "date": "2026-11-30T02:03:51-05:00",
+    "title": "Nespresso Vertuo Pop+ Coffee and Espresso Machine by De'Longhi in Black",
+    "store": "amazon",
+    "asin": "B0DVD67F76",
+    "category": "Home & Kitchen",
+    "emoji": "☕",
+    "summary": "A compact Vertuo capsule machine in black with five cup sizes and a 25 oz water tank, made by De'Longhi for Nespresso.",
+    "why": "Amazon sells and ships this color itself, and other major retailers currently list the same machine for noticeably more.",
+    "who": [
+      "Small kitchens and apartments that need a slim machine",
+      "Anyone who wants espresso and full-size coffee from one pod system",
+      "Gift buyers shopping for a coffee lover"
+    ],
+    "watch": "It only brews Nespresso Vertuo capsules, which cost more per cup than ground coffee, and this deal is for the black model only, so check the color before you order.",
+    "verdict": "A solid pick if you already like Vertuo pods or want an easy, space-saving coffee setup."
+  },
+  {
+    "slug": "kitchenaid-shave-ice-attachment",
+    "date": "2026-11-30T02:03:51-05:00",
+    "title": "KitchenAid Shave Ice Attachment for Stand Mixers",
+    "store": "amazon",
+    "asin": "B09WNG8RFY",
+    "category": "Home & Kitchen",
+    "emoji": "🍧",
+    "summary": "A genuine KitchenAid attachment that connects to the power hub of a household KitchenAid stand mixer and turns ice into fine, snow-like shaved ice.",
+    "why": "Amazon sells and ships it, it holds a 4.7-star rating from more than 1,800 reviews, and other major retailers list it for noticeably more.",
+    "who": [
+      "KitchenAid stand mixer owners",
+      "Anyone who makes snow cones or shaved-ice desserts at home",
+      "Summer party hosts and families with kids"
+    ],
+    "watch": "It needs a KitchenAid stand mixer with the attachment hub, and the mixer is not included. KitchenAid's rated output is over 1 pint of shaved ice in about 60 seconds, not counting prep time.",
+    "verdict": "A great add-on if you already own the mixer, since it saves buying a separate ice shaver."
   }
 ]
