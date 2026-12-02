@@ -222,3 +222,4 @@ amazon:B09WNG8RFY
 amazon:B09XGXRVXC
 amazon:B097QZGRCQ
 woot:new-amazon-fire-tv-stick-4k-plus-with-ai-powered-fire-tv-search-2
+amazon:B0C548MYF3
