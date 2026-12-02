@@ -220,3 +220,5 @@ amazon:B0FR6937TP
 amazon:B0DVD67F76
 amazon:B09WNG8RFY
 amazon:B09XGXRVXC
+amazon:B097QZGRCQ
+woot:new-amazon-fire-tv-stick-4k-plus-with-ai-powered-fire-tv-search-2
